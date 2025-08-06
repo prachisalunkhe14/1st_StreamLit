@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("My Stream Project")
+st.title("Prachi Stream Project")
 st.write("This is the place where you can write any describtion or text")
 
 # For Slider
@@ -21,4 +21,4 @@ st.title("Text Input Example")
 text_input_value = st.text_input('Enter some text:')
 if text_input_value:
     st.write(f'You entered: {text_input_value}')
-    
+
